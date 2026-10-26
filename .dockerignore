@@ -4,4 +4,3 @@ server/content
 __pycache__
 *.pyc
 .git
-.env

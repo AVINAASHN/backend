@@ -1,28 +1,11 @@
 {
     "programs": [
         {
-            "id": 5,
-            "title": "Lab Access & Prototyping",
-            "image": "/media/programs/lab-access.webp",
-            "short_description": "Explore our innovation labs with state-of-the-art equipment.",
-            "description": "Get access to our fully equipped fabrication labs including 3D printers, laser cutters, CNC machines, and electronics workstations. Whether you're building a prototype for a competition or a startup MVP, our labs provide the tools and technical support you need to bring your ideas to life.",
-            "apply_url": "https://www.iitjammu.ac.in/faculty/~M.T%20Arvind"
-        },
-        {
-            "id": 6,
-            "title": "qwertyu",
-            "image": "http://localhost:8000/media/uploads/Screenshot_2026-03-19_181907.png",
-            "short_description": "sdfiy",
-            "description": "hjgcshdgckh",
-            "apply_url": "https://www.iitjammu.ac.in/faculty/~M.T%20Arvind"
-        },
-        {
-            "id": 7,
-            "title": "qwerhj",
-            "image": "http://localhost:8000/media/uploads/WhatsApp_Image_2026-03-28_at_1.03.38_PM.jpeg",
-            "short_description": "sdfghjk",
-            "description": "zzxdcfvgbhn",
-            "apply_url": ""
+            "title": "SEED Program 2026",
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/WhatsApp_Image_2026-04-28_at_4.23.10_PM.jpeg",
+            "short_description": "The Indian Institute of Technology Jammu, through its Institute Innovation and Entrepreneurship Development Centre (I2EDC), successfully conducted a One-Day SEED (Student Enrichment through Engineering and Design) Programme on April 25, 2026, under its School Student Training Programme.",
+            "description": "The programme, themed “Empowering Schools, Transforming Futures,” welcomed around 30 students from Delhi Public School, Udhampur, offering them hands-on exposure to engineering, design, and innovation. The initiative aimed to bridge the gap between classroom learning and real-world technological applications.",
+            "apply_url": "https://www.linkedin.com/posts/seed-programme-2026-at-iit-jammu-ugcPost-7453782861876396032-nN5q?utm_source=share&utm_medium=member_android&rcm=ACoAAAhn8rYBRJY1t72R7lo-2KauHyYU8G7uU-E"
         }
     ]
 }

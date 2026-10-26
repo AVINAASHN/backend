@@ -21,13 +21,13 @@
         {
             "name": "Prof. Yogesh M. Nimdeo",
             "role": "Committee Member",
-            "image": "https://iitjammu.ac.in/faculty/documents/images/1669361029600.png",
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/1669361029600.png",
             "click_here": "https://www.iitjammu.ac.in/faculty/~yogeshmadhukarraonimdeo"
         },
         {
             "name": "Prof. Nalin Kumar Sharma",
             "role": "Committee Member",
-            "image": "https://iitjammu.ac.in/news/2023/faculty/dr-nalin-kumar-sharma-joins-iit-jammu.png",
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/1704698760688.jpeg",
             "click_here": "https://iitjammu.ac.in/post/dr-nalin-kumar-sharma-joins-iit-jammu"
         }
     ],
@@ -57,14 +57,14 @@
     ],
     "club_heads": [
         {
-            "name": "Drish Mahajan",
+            "name": "Aryan Singh",
             "role": "Manager, Tinkering Lab",
-            "image": "/media/uploads/drish.jpeg"
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/Aryan_Manager_Tinkering_lab2.jpg"
         },
         {
-            "name": "Bhavishya",
-            "role": "Manager, ProtoSpace",
-            "image": "/media/uploads/IMG-20260205-WA0025.jpg"
+            "name": "Sparsh Dubey",
+            "role": "Manager, Protospace",
+            "image": "/media/uploads/1000231829.jpg"
         },
         {
             "name": " Gaurav Tiwari",
@@ -87,14 +87,14 @@
             "image": "/media/uploads/IMG-20260205-WA0020.jpg"
         },
         {
-            "name": "Mitul Kalivarapu",
-            "role": "Co- Manager, Tinkering Lab",
-            "image": "/media/uploads/294A3002.jpg"
+            "name": "Arpit Goyal",
+            "role": "Co-Manager, Tinkering Lab",
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/ArpitGoyal_CoManager_TinkeringLab_Medium.jpg"
         },
         {
-            "name": "Sparsh Dubey",
-            "role": "Co- Manager, Protospace",
-            "image": "/media/uploads/1000231829.jpg"
+            "name": "Prithvi Solanki",
+            "role": "Co-Manager, ProtoSpace",
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/Prithvi_Singh_Solanki___Co-manager__Protospace_.jpg"
         },
         {
             "name": "Owais Ansar",
@@ -102,14 +102,74 @@
             "image": ""
         },
         {
-            "name": "Purva",
+            "name": "Ansh Saxena",
             "role": "Student Head, Outreach",
-            "image": "https://i2edc.iitjammu.ac.in/media/uploads/WhatsApp_Image_2026-03-28_at_11.11.32_AM.jpeg"
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/AnshSaxena_Outreach_Head.jpg"
         },
         {
-            "name": "Anmol Negi",
+            "name": "Hardik Shakya",
             "role": "Student Head, Outreach",
-            "image": "/media/uploads/IMG-20260205-WA0024_1rEaDPX.jpg"
+            "image": ""
+        },
+        {
+            "name": "Aditya Shankhwar",
+            "role": "Student Head, Outreach",
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/AdityaShankhwar_Outreach_Head.jpg"
+        },
+        {
+            "name": "Shrikant Pattawi",
+            "role": "Web-D Head",
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/ShrikantPattawi_WedDev_Head_uKtJd1t.jpg"
+        },
+        {
+            "name": "Avinaash",
+            "role": "Web-D Head",
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/Avinaash_Webdev_Head_Medium_lDhbWTT.jpg"
+        },
+        {
+            "name": "Arushi Sharma",
+            "role": "Web-D Co-Head",
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/pic.jpeg"
+        },
+        {
+            "name": "Bhukya Sai Prasanna",
+            "role": "Web-D Co-Head",
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/Bhukya_Sai_Prasanna_webdev_co_head__Medium_oLrMFDc.jpg"
+        },
+        {
+            "name": "Hruthik Rohith",
+            "role": "Web-D Co-Head",
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/Hruthik_Rohith_Webdev_CoHead_Medium_kPBZMSk.jpg"
+        },
+        {
+            "name": "Bhavneet",
+            "role": "Media Head",
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/Bhavneet_MediaTeam_Head.jpg"
+        },
+        {
+            "name": "Madhura",
+            "role": "Inventory Head",
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/Madhura_inventory_head_vWOymxO.jpg"
+        },
+        {
+            "name": "Raamaansh Gupta",
+            "role": "Inventory Co-Head",
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/RaamaanshGupta_inventory_cohead.jpg"
+        },
+        {
+            "name": "Hardik",
+            "role": "Event Management Head",
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/Hardik_EventManagement_Head.jpg"
+        },
+        {
+            "name": "Anand Patel",
+            "role": "Event Management Co-Head",
+            "image": "https://i2edc.iitjammu.ac.in/media/uploads/AnandPatel_EventManagement_Co-Head.jpg"
+        },
+        {
+            "name": "Ansh Gupta",
+            "role": "Event Management Head",
+            "image": ""
         }
     ]
 }
