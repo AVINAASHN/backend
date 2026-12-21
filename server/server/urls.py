@@ -33,6 +33,7 @@ urlpatterns = [
     path("api/query/", include("query.urls")),  # services endpoints
     path("api/content/", include("content_app.urls")),  # content editor endpoints
     path("api/piga/", include("piga.urls")),  # PIGA application endpoints
+    path("api/curiosity/", include("curiosity.urls")),  # Curiosity Project application endpoints
 ]
 
 if settings.DEBUG:

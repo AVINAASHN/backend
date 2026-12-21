@@ -54,8 +54,16 @@ class SignupView(generics.CreateAPIView):
             last_name=last_name,
         )
 
-        # Generate OTP
-        otp = send_otp_email(email, reason="signup")
+        # Generate OTP (clean up user if sending fails so account isn't stuck inactive)
+        try:
+            otp = send_otp_email(email, reason="signup")
+        except Exception as exc:
+            user.delete()
+            return Response(
+                {"error": f"Failed to send OTP email: {exc}"},
+                status=status.HTTP_500_INTERNAL_SERVER_ERROR,
+            )
+
         otp_store[username] = {
             "otp": otp,
             "expires_at": datetime.datetime.now() + datetime.timedelta(minutes=15),
@@ -162,18 +170,26 @@ class LoginView(APIView):
                 status=status.HTTP_400_BAD_REQUEST,
             )
 
-        try:
-            user_obj = User.objects.get(email=email)
-        except User.DoesNotExist:
+        user_obj = (
+            User.objects.filter(email=email).first()
+            or User.objects.filter(email__iexact=email).first()
+        )
+        if not user_obj:
             return Response(
                 {"error": "Invalid credentials"},
                 status=status.HTTP_401_UNAUTHORIZED,
             )
 
-        user = authenticate(username=user_obj.username, password=password)
-        if user is None or not user.is_active:
+        if not user_obj.is_active:
             return Response(
-                {"error": "Invalid credentials or inactive account"},
+                {"error": "Account is not verified/active. Please verify your OTP."},
+                status=status.HTTP_401_UNAUTHORIZED,
+            )
+
+        user = authenticate(username=user_obj.username, password=password)
+        if user is None:
+            return Response(
+                {"error": "Invalid credentials"},
                 status=status.HTTP_401_UNAUTHORIZED,
             )
 
